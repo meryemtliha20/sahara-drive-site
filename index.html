@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahara Drive | كراء سيارات في تونس</title>
+  <meta name="description" content="كراء سيارات في تونس بأسعار مناسبة، حجز سريع عبر واتساب، وتسليم في المطار أو الفندق." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #ffffff;
+      color: #111827;
+    }
+    a { text-decoration: none; }
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+    header {
+      background: #111827;
+      color: white;
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    nav .logo {
+      font-size: 28px;
+      font-weight: bold;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    nav ul li a {
+      color: white;
+      font-weight: bold;
+    }
+    .btn {
+      display: inline-block;
+      background: #111827;
+      color: white;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+    .btn-light {
+      background: white;
+      color: #111827;
+    }
+    .hero {
+      background: linear-gradient(rgba(17,24,39,0.65), rgba(17,24,39,0.65)),
+      url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: white;
+      padding: 100px 0;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 20px;
+      max-width: 700px;
+      margin: auto;
+      margin-bottom: 30px;
+    }
+    section {
+      padding: 70px 0;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .section-title h2 {
+      font-size: 34px;
+      margin-bottom: 10px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: #f9fafb;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    }
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 20px;
+    }
+    .card-content h3 {
+      margin-bottom: 10px;
+      font-size: 22px;
+    }
+    .price {
+      color: #111827;
+      font-weight: bold;
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+    .features, .testimonials, .faq-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .feature, .testimonial, .faq-item {
+      background: #f9fafb;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+    }
+    .contact-box {
+      background: #111827;
+      color: white;
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+    }
+    .contact-box p {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+    footer {
+      background: #111827;
+      color: white;
+      text-align: center;
+      padding: 25px 0;
+      margin-top: 40px;
+    }
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 34px; }
+      .hero p { font-size: 18px; }
+      nav { justify-content: center; text-align: center; }
+      nav ul { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Sahara Drive</div>
+        <ul>
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#about">من نحن</a></li>
+          <li><a href="#cars">السيارات</a></li>
+          <li><a href="#faq">الأسئلة</a></li>
+          <li><a href="#contact">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <h1>كراء سيارات في تونس بسهولة</h1>
+      <p>سيارات اقتصادية، عائلية، وفاخرة مع خدمة حجز سريعة وتسليم في المطار أو الفندق.</p>
+      <a class="btn btn-light" href="#cars">شوف السيارات</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-title">
+        <h2>من نحن</h2>
+        <p>Sahara Drive شركة كراء سيارات في تونس توفّر خدمة سريعة، واضحة، ومريحة للحرفاء.</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <h3>تسليم في المطار</h3>
+          <p>نسلّم السيارة في المطار أو الفندق أو أي عنوان متفق عليه.</p>
+        </div>
+        <div class="feature">
+          <h3>أسعار مناسبة</h3>
+          <p>أسعار يومية وأسبوعية وشهرية تناسب كل الميزانيات.</p>
+        </div>
+        <div class="feature">
+          <h3>حجز سريع</h3>
+          <p>تنجم تحجز مباشرة عبر واتساب في وقت قصير جدًا.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cars">
+    <div class="container">
+      <div class="section-title">
+        <h2>السيارات المتوفرة</h2>
+        <p>بعض السيارات الجاهزة للحجز</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=80" alt="Hyundai i10">
+          <div class="card-content">
+            <h3>Hyundai i10</h3>
+            <div class="price">95 د.ت / اليوم</div>
+            <p>أوتوماتيك - 4 مقاعد - اقتصادية</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80" alt="Kia Rio">
+          <div class="card-content">
+            <h3>Kia Rio</h3>
+            <div class="price">120 د.ت / اليوم</div>
+            <p>أوتوماتيك - 5 مقاعد - عائلية</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=80" alt="Nissan Versa">
+          <div class="card-content">
+            <h3>Nissan Versa</h3>
+            <div class="price">135 د.ت / اليوم</div>
+            <p>أوتوماتيك - 5 مقاعد - مريحة</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1200&q=80" alt="Chevrolet Tahoe">
+          <div class="card-content">
+            <h3>Chevrolet Tahoe</h3>
+            <div class="price">320 د.ت / اليوم</div>
+            <p>أوتوماتيك - 7 مقاعد - فخمة</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <h2>آراء الحرفاء</h2>
+      </div>
+      <div class="testimonials">
+        <div class="testimonial">
+          <p>خدمة ممتازة والسيارة وصلت في الوقت. تجربة محترمة برشة.</p>
+          <strong>- Yassine</strong>
+        </div>
+        <div class="testimonial">
+          <p>الرد كان سريع على واتساب وكل شيء واضح من الأول.</p>
+          <strong>- Meriem</strong>
+        </div>
+        <div class="testimonial">
+          <p>السيارة نظيفة جدًا والأسعار معقولة مقارنة بالخدمة.</p>
+          <strong>- Aziz</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-title">
+        <h2>الأسئلة الشائعة</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>شنو الوثائق المطلوبة؟</h3>
+          <p>بطاقة تعريف أو جواز سفر، ورخصة سياقة.</p>
+        </div>
+        <div class="faq-item">
+          <h3>هل يوجد توصيل للمطار؟</h3>
+          <p>نعم، التسليم في المطار متوفر حسب الموعد.</p>
+        </div>
+        <div class="faq-item">
+          <h3>كيفاش نعمل الحجز؟</h3>
+          <p>تنجم تبعث على واتساب وتثبت التوفر والموعد.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <h2>اتصل بنا</h2>
+        <p>الهاتف: +216 55 123 456</p>
+        <p>واتساب: +216 55 123 456</p>
+        <p>الإيميل: contact@saharadrive.tn</p>
+        <p>العنوان: تونس العاصمة، قرب المطار</p>
+        <br />
+        <a class="btn btn-light" href="https://wa.me/21655123456" target="_blank">احجز عبر واتساب</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Sahara Drive - جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+</body>
+</html>
